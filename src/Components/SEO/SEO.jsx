@@ -30,7 +30,8 @@ const SEO = ({ title, description, type = 'website', image, route = '' }) => {
         '@type': 'Person',
         '@id': `${siteUrl}/#person`,
         name: 'Mohd Faziel',
-        description: 'Professional web developer specializing in React and modern web technologies',
+        jobTitle: 'Data Analyst',
+        description: 'Portfolio of Mohd Faziel, focused on data analytics, problem-solving and turning data into useful insights.',
         url: siteUrl,
         sameAs: [
           'https://github.com/mohdfaziel', // Update with your actual GitHub profile
@@ -45,6 +46,8 @@ const SEO = ({ title, description, type = 'website', image, route = '' }) => {
       {/* Basic Meta Tags */}
       <title>{title}</title>
       <meta name="description" content={description} />
+      <meta name="keywords" content="Mohd Faziel, Data Analyst, Data Analytics, Problem Solving, Data Insights" />
+      <meta name="author" content="Mohd Faziel" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <link rel="canonical" href={fullUrl} />
 

@@ -3,7 +3,7 @@
 <div align="center">
   <img src="https://faziel.vercel.app/fevicon.png" alt="Portfolio Logo" width="80" height="80" />
   
-  ### Modern • Interactive • AI-Powered Portfolio
+  ### Modern • Interactive • Data Analytics Portfolio
   
   [![Live Demo](https://img.shields.io/badge/Live%20Demo-faziel.vercel.app-blue?style=for-the-badge&logo=vercel)](https://faziel.vercel.app/)
   [![GitHub](https://img.shields.io/badge/GitHub-Portfolio--New-black?style=for-the-badge&logo=github)](https://github.com/mohdfaziel/Portfolio-New)
@@ -15,7 +15,7 @@
 
 ## 🚀 Overview
 
-A cutting-edge, responsive portfolio website showcasing the skills, projects, and experience of **Mohd Faziel**, a passionate Full-Stack Developer. Built with modern web technologies for smooth, interactive user engagement.
+A cutting-edge, responsive portfolio website showcasing the skills, projects, and experience of **Mohd Faziel**, focused on data analytics, problem-solving and turning data into useful insights.
 
 ### ✨ Key Highlights
 
@@ -36,12 +36,9 @@ A cutting-edge, responsive portfolio website showcasing the skills, projects, an
 - **Animation:** Framer Motion 11.11.11
 
 ### Libraries & Tools
-- **Icons:** React Icons 5.3.0, Tabler Icons
-- **Fonts:** Poppins, Inter (via Fontsource)
-- **Animation:** React Spring, Lottie React
-- **Routing:** React Router DOM 6.28.0
+- **Icons:** React Icons 5.3.0
+- **Fonts:** Poppins (via Fontsource)
 - **SEO:** React Helmet Async 2.0.5
-- **Effects:** React Simple Typewriter
 
 ### Development Tools
 - **Linting:** ESLint 9.13.0
@@ -77,16 +74,21 @@ src/
 ### 📋 Sections
 - **🏠 Home** - Hero section with animated introduction
 - **👨‍💻 About** - Personal background and educational qualifications
-- **🚀 Projects** - Showcase of 5+ development projects
-- **⚡ Skills** - Technical expertise and tools
+- **🚀 Projects** - Showcase of data-focused projects
+- **⚡ Skills** - Data analytics tools and technologies
 - **🏆 Certifications** - Professional certifications and achievements
 
 ### 🎯 Project Showcase
-1. **RoyNect** - Full-stack e-commerce platform (React, Firebase, Razorpay)
-2. **HIV Quest** - Educational platform with gamification (React, TypeScript)
-3. **Portfolio** - This very website (React, Tailwind, Framer Motion)
-4. **Blog WebApp** - Content management system (React, Appwrite)
-5. **Aatiqa Bakes** - Bakery website UI (React, Tailwind, Framer Motion)
+1. **EcoMeter** - ML-powered tool that predicts vehicle CO2 emissions (React, Node.js, Python)
+2. **RoyNect** - E-commerce platform for a honey store (React, Tailwind, Firebase, Node.js)
+3. **HIV Quest** - Interactive HIV/AIDS education platform (React, Tailwind, TypeScript, Firebase)
+
+### ⚡ Skills
+- **Programming & Querying:** Python, SQL
+- **Data Analysis:** Pandas, NumPy
+- **Visualisation:** Matplotlib, Seaborn, Power BI
+- **Version Control & Collaboration:** Git, GitHub
+- **Framework:** React
 
 ---
 
@@ -212,9 +214,9 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-## 👨‍💻 Developer
+## 👤 Author
 
-**Mohd Faziel**
+**Mohd Faziel** — Data Analyst
 - 🌐 Portfolio: [faziel.vercel.app](https://faziel.vercel.app/)
 - 💼 LinkedIn: [mohdfaziel](https://www.linkedin.com/in/mohdfaziel/)
 - 🐙 GitHub: [mohdfaziel](https://github.com/mohdfaziel)

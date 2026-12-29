@@ -1,6 +1,7 @@
 {
   "short_name": "Portfolio",
-  "name": "Mohd Faziel - Portfolio",
+  "name": "Mohd Faziel | Data Analyst",
+  "description": "Portfolio of Mohd Faziel, focused on data analytics, problem-solving and turning data into useful insights.",
   "icons": [
     {
       "src": "favicon.ico",

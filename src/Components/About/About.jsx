@@ -8,7 +8,7 @@ export default function About() {
     {
       year: '2020-2021',
       board: 'JKBOSE',
-      institute: 'Boys HSS',
+      institute: 'HSS Bhaderwah',
       location: 'Bhadarwah, J&K',
       desc: 'Completed my 12th grade with 96% in the Science Stream.',
       isCurrent: false
@@ -18,7 +18,7 @@ export default function About() {
       board: 'AKTU',
       institute: 'Galgotias College of Engineering and Technology',
       location: 'Noida, Uttar Pradesh',
-      desc: 'Currently pursuing a Bachelor of Technology in Computer Science Engineering',
+      desc: 'Completed a Bachelor of Technology in Computer Science Engineering with First Division.',
       isCurrent: true
     }
   ];
@@ -52,7 +52,7 @@ export default function About() {
               itemProp="description"
             >
               <TextGenerateEffect 
-                words="Hi there! I'm an eager developer who likes to write code and make new stuff. I'm working toward a Bachelor of Technology in Computer Science Engineering. I'm always willing to learn about and experiment with new technologies. I am skilled in many programming languages and technologies, including C, Java, JavaScript and React. I'm constantly looking for new projects to work on and possibilities to interact with other devs. I'm excited to grow as a developer, learn new things, and contribute to the tech sector."
+                words="Hi there! I'm a Trainee Decision Scientist at Mu Sigma, with a B.Tech in Computer Science Engineering. I enjoy working with data, breaking down complex problems and finding insights that support better decisions. I'm always eager to learn, try new approaches and work with people who are curious too. I'm excited to keep growing and make a meaningful impact through data."
                 duration={0.05} 
                 staggerDelay={0.03} 
                 filter={true}

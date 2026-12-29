@@ -1,44 +1,31 @@
 import { motion } from "framer-motion";
 import fadeIn from "../../Framer/Fadein.js";
 import {
-  js,
-  c,
-  j,
-  css,
-  figma,
+  python,
+  sql,
+  pandas,
+  numpy,
+  matplotlib,
+  seaborn,
+  powerbi,
   git,
   github,
-  html,
   react,
-  tw,
-  firebase,
-  appwrite,
-  vite,
-  mongo,
-  express,
-  node2,
-
 } from "./Icons/Icons";
 import Skill from "./Skill.jsx";
-import SkillButton from "../Certifications/CerButton.jsx";
 
 export default function Skills() {
   const skills = [
-  { title: "MongoDB", purpose: "DataBase", logo: mongo },
-  { title: "Express", purpose: "FrameWork", logo: express },
-  { title: "React", purpose: "FrameWork", logo: react },
-  { title: "Node.js", purpose: "Runtime Environment", logo: node2 },
-  { title: "JavaScript", purpose: "Interaction", logo: js },
-  { title: "C", purpose: "Programming", logo: c },
-  { title: "Java", purpose: "Programming", logo: j },
-  { title: "CSS", purpose: "User Interface", logo: css },
-  { title: "Figma", purpose: "Design Tool", logo: figma },
-  { title: "Git", purpose: "Versioning", logo: git },
-  { title: "Github", purpose: "Collaboration", logo: github },
-  { title: "HTML", purpose: "Structure", logo: html },
-  { title: "Tailwind", purpose: "User Interface", logo: tw },
-  { title: "Vite", purpose: "Bundling", logo: vite },
-  { title: "Firebase", purpose: "BaaS", logo: firebase },
+  { title: "Python", purpose: "Programming", logo: python },
+  { title: "SQL", purpose: "Querying", logo: sql },
+  { title: "Pandas", purpose: "Data Analysis", logo: pandas },
+  { title: "NumPy", purpose: "Numerical Computing", logo: numpy },
+  { title: "Matplotlib", purpose: "Visualisation", logo: matplotlib },
+  { title: "Seaborn", purpose: "Visualisation", logo: seaborn },
+  { title: "Power BI", purpose: "Dashboards", logo: powerbi },
+  { title: "Git", purpose: "Version Control", logo: git },
+  { title: "GitHub", purpose: "Collaboration", logo: github },
+  { title: "React", purpose: "Framework", logo: react },
 ];
 
 
@@ -65,8 +52,7 @@ export default function Skills() {
               className="z-10 text-sm text-justify md:text-lg text-unactive"
               itemProp="description"
             >
-              Discover the powerful tools and technologies I use to create
-              exceptional, high-performing websites & applications.
+              The tools I use to analyse data and turn it into useful insights.
             </p>
           </motion.header>
           <div 

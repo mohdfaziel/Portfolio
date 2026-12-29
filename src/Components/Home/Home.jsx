@@ -1,4 +1,3 @@
-import { Cursor, useTypewriter } from "react-simple-typewriter";
 import Image from "../../assets/Image.jpg";
 import { motion } from "framer-motion";
 import fadeIn from "../../Framer/Fadein.js";
@@ -15,11 +14,6 @@ import RotatingText from "../../utils/RotatingText.jsx";
 import { BackgroundBeamsWithCollision } from "../../utils/BackgroundBeams/BackgroundBeamsWithCollision .jsx";
 
 export default function Home() {
-  const [text] = useTypewriter({
-    words: ["Web Developer", "Coder", "Programmer"],
-    loop: {},
-  });
-
   return (
     <>
       <BackgroundBeamsWithCollision className="min-h-screen w-full bg-dark1">
@@ -78,7 +72,7 @@ export default function Home() {
               <div className="Info flex flex-col gap-2 justify-center items-start">
                 <h className="text-6xl md:text-7xl">I'm</h>
                 <RotatingText
-                  texts={["Web Developer", "Coder", "Programmer"]}
+                  texts={["Data Analyst", "Problem Solver"]}
                   mainClassName="text-main overflow-hidden text-3xl md:text-6xl"
                   staggerFrom={"last"}
                   initial={{ y: "100%" }}
@@ -90,8 +84,7 @@ export default function Home() {
                   rotationInterval={2000}
                 />
                 <p className="text-sm md:text-lg text-justify w-[18rem] md:w-[30rem] text-unactive">
-                  MERN Developer. Dedicated to crafting cutting-edge, user-centric
-                  web solutions with a creative touch.
+                  Curious and detail-oriented, I turn data into clear insights that support better decisions.
                 </p>
                 <a
                   href={resume}

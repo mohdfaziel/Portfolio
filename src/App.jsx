@@ -12,8 +12,8 @@ function App() {
   return (
     <>
       <SEO
-        title="Mohd Faziel | Full Stack Developer"
-        description="Professional portfolio showcasing web development projects, skills, and experience in React, JavaScript, and modern web technologies."
+        title="Mohd Faziel | Data Analyst"
+        description="Portfolio of Mohd Faziel, focused on data analytics, problem-solving and turning data into useful insights."
       />
         <div className="overflow-x-hidden">
           <header>
