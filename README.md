@@ -1,4 +1,4 @@
-# 🌟 Portfolio Website - Mohd Faziel
+# 🌟 Data Analytics Portfolio - Mohd Faziel
 
 <div align="center">
   <img src="https://faziel.vercel.app/fevicon.png" alt="Portfolio Logo" width="80" height="80" />
@@ -15,7 +15,7 @@
 
 ## 🚀 Overview
 
-A cutting-edge, responsive portfolio website showcasing the skills, projects, and experience of **Mohd Faziel**, focused on data analytics, problem-solving and turning data into useful insights.
+A cutting-edge, responsive portfolio showcasing the skills, projects, and experience of **Mohd Faziel**, focused on data analytics, problem-solving and turning data into useful insights.
 
 ### ✨ Key Highlights
 
@@ -60,7 +60,7 @@ src/
 │   │   ├── Images/           # Project screenshots
 │   │   └── Logos/            # Project logos
 │   ├── SEO/                  # SEO optimization
-│   └── Skills/               # Technical skills display
+│   └── Skills/               # Data analytics skills display
 ├── assets/                   # Static assets
 ├── Framer/                   # Animation utilities
 ├── styles/                   # Global styles

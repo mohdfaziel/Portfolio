@@ -14,8 +14,8 @@ export default function Footer() {
     >
       <div className="container w-full flex flex-col gap-3 justify-center items-center">
         <SplitText
-          text="Imagining, Designing, and Delivering!"
-          className="text-5xl py-2 md:text-6xl text-center bg-gradient-to-t from-dark2 to-active bg-clip-text"
+          text="Analysing, Visualising, and Delivering Insights!"
+          className="text-3xl py-2 md:text-6xl text-center bg-gradient-to-t from-dark2 to-active bg-clip-text"
           delay={50}
           animationFrom={{ opacity: 0, transform: "translate3d(0,50px,0)" }}
           animationTo={{ opacity: 1, transform: "translate3d(0,0,0)" }}
