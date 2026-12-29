@@ -15,11 +15,10 @@
 
 ## 🚀 Overview
 
-A cutting-edge, responsive portfolio website showcasing the skills, projects, and experience of **Mohd Faziel**, a passionate Full-Stack Developer. Built with modern web technologies and featuring an **AI-powered chatbot (FazBot)** for interactive user engagement.
+A cutting-edge, responsive portfolio website showcasing the skills, projects, and experience of **Mohd Faziel**, a passionate Full-Stack Developer. Built with modern web technologies for smooth, interactive user engagement.
 
 ### ✨ Key Highlights
 
-- 🤖 **AI-Powered Chatbot** - Interactive FazBot using Google's Gemini AI
 - 🎨 **Modern UI/UX** - Sleek design with smooth animations
 - 📱 **Fully Responsive** - Optimized for all devices
 - ⚡ **Performance Optimized** - Built with Vite for lightning-fast loading
@@ -35,7 +34,6 @@ A cutting-edge, responsive portfolio website showcasing the skills, projects, an
 - **Build Tool:** Vite 5.4.10
 - **Styling:** Tailwind CSS 3.4.14
 - **Animation:** Framer Motion 11.11.11
-- **AI Integration:** Google Generative AI 0.24.1
 
 ### Libraries & Tools
 - **Icons:** React Icons 5.3.0, Tabler Icons
@@ -59,10 +57,6 @@ src/
 ├── Components/
 │   ├── About/                 # About section with qualifications
 │   ├── Certifications/        # Certificates and achievements
-│   ├── FazBot/               # AI chatbot implementation
-│   │   ├── Bot.jsx           # Main chatbot component
-│   │   ├── Avatar.jsx        # Animated avatar
-│   │   └── personalData.js   # AI training data
 │   ├── Home/                 # Landing section
 │   ├── Nav/                  # Navigation components
 │   ├── Projects/             # Project showcase
@@ -79,12 +73,6 @@ src/
 ---
 
 ## 🌟 Features
-
-### 🤖 FazBot - AI Assistant
-- **Context-Aware Conversations** - Maintains chat history during sessions
-- **Personal Information** - Knows about Faziel's background, skills, and projects
-- **Natural Interactions** - Casual, friendly conversation style
-- **Smart Responses** - Handles greetings, questions, and portfolio inquiries
 
 ### 📋 Sections
 - **🏠 Home** - Hero section with animated introduction
@@ -107,7 +95,6 @@ src/
 ### Prerequisites
 - Node.js (v16 or higher)
 - npm or yarn
-- Google Gemini API key (for FazBot)
 
 ### Installation
 
@@ -122,18 +109,12 @@ src/
    npm install
    ```
 
-3. **Set up environment variables**
-   ```bash
-   # Create .env file in root directory
-   VITE_API=your_google_gemini_api_key_here
-   ```
-
-4. **Start development server**
+3. **Start development server**
    ```bash
    npm run dev
    ```
 
-5. **Open in browser**
+4. **Open in browser**
    ```
    http://localhost:5173
    ```
@@ -151,11 +132,6 @@ npm run preview
 ---
 
 ## 🔧 Configuration
-
-### Environment Variables
-```env
-VITE_API=your_google_gemini_api_key
-```
 
 ### Tailwind Configuration
 Custom theme with branded colors:
@@ -184,37 +160,6 @@ Custom theme with branded colors:
 - **Mobile-first** approach
 - **Breakpoints:** sm, md, lg, xl
 - **Flexible layouts** for all screen sizes
-
----
-
-## 🤖 FazBot Integration
-
-### Features
-- Uses Google's Gemini AI for natural language processing
-- Maintains conversation context within browser session
-- Trained on personal data for accurate responses
-- Handles both casual chat and portfolio inquiries
-
-### Implementation
-```javascript
-// Initialize Gemini AI
-const genAI = new GoogleGenerativeAI(API_KEY);
-const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
-
-// Start chat with context
-const chat = model.startChat({
-  history: [
-    {
-      role: "user",
-      parts: [{ text: PersonalData }],
-    },
-    {
-      role: "model", 
-      parts: [{ text: "Got it, I'll remember this." }],
-    },
-  ],
-});
-```
 
 ---
 
@@ -255,7 +200,6 @@ The portfolio is deployed on **Vercel** with automatic deployments from the main
 ### Deploy Your Own
 1. Fork this repository
 2. Connect to Vercel/Netlify
-3. Add environment variables
 4. Deploy!
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/mohdfaziel/Portfolio-New)

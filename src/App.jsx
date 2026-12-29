@@ -7,7 +7,6 @@ import Certifications from "./Components/Certifications/Certifications";
 import About from "./Components/About/About";
 import Footer from "./Components/Footer";
 import SEO from "./Components/SEO/SEO";
-import Bot from "./Components/FazBot/Bot";
 
 function App() {
   return (
@@ -38,7 +37,6 @@ function App() {
             </section>
           </main>
           <Footer />
-          {/* <Bot /> */}
         </div>
     </>
   );
